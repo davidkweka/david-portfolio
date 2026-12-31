@@ -8,7 +8,7 @@ const LINKEDIN = "";
 const projects = [];
 
 const education = [
-  { title: "National Institute of Transport", year: "2025", text: "Bachelor of Computer Science" },
+  { title: "National Institute of Transport", year: "2025", text: "Bachelor Degree in Computer Science" },
 ];
 
 const skills = [
