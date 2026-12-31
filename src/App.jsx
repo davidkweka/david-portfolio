@@ -18,6 +18,7 @@ const skills = [
   "Advanced Networking",
   "Windows and Linux administration",
   "IT support and hardware repair",
+  "Machine Learning, Training and finetuning models"
 ];
 
 const A = ({ href, children }) => (
