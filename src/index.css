@@ -1,16 +1,11 @@
+@import "@fontsource/outfit/600.css";
+@import "@fontsource/roboto-mono/400.css";
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
-:root {
-  font-family: "Inter", sans-serif;
+@theme {
+  --font-head: "Outfit", sans-serif;
+  --font-mono: "Roboto Mono", monospace;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  min-width: 320px;
-}
+body { @apply bg-[#404040] font-mono text-[14.4px] leading-[25px] text-[#222]; }
+h1, h2, h3 { @apply font-head font-semibold tracking-[-0.03em]; }
