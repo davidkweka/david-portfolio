@@ -70,8 +70,9 @@ export default function App() {
   	<A href="#education">where I studied</A>.
 	</p>
 
-          <a href={EMAIL} className="mt-8 inline-block hover:underline">Get in touch →</a>
-
+	<a href={EMAIL} className="mt-8 inline-block py-1 font-medium hover:opacity-60">
+	  <span className="underline decoration-2 underline-offset-4">Get in touch</span> →
+	</a>
           {projects.length > 0 && <Cards title="Projects" items={projects} />}
           <Cards id="education" title="Education" items={education} />
 
