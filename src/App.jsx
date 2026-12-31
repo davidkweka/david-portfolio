@@ -63,13 +63,12 @@ export default function App() {
           </h1>
 
           <p className="mt-8">
-            Right now, I’m at Computer Center Tanzania, helping customers with
-            software and networking solutions. I also keep building my{" "}
-            <A href="#skills">skills</A> on the foundation of my{" "}
-            <A href="#education">computer science degree</A>
-            {GITHUB && <>, and I share my code on <A href={GITHUB}>GitHub</A></>}
-            {LINKEDIN && <>. You can also find me on <A href={LINKEDIN}>LinkedIn</A></>}.
-          </p>
+  	I work at Computer Center Tanzania, helping customers find, set up and
+  	run the right software and networking tools. Outside work, I build with
+  	React and experiment in my home lab. Here’s{" "}
+  	<A href="#skills">what I work with</A> and{" "}
+  	<A href="#education">where I studied</A>.
+	</p>
 
           <a href={EMAIL} className="mt-8 inline-block hover:underline">Get in touch →</a>
 
