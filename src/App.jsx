@@ -53,8 +53,8 @@ function Cards({ id, title, items }) {
 
 export default function App() {
   return (
-    <div className="min-h-screen px-3 pt-3 sm:px-[60px] sm:pt-24">
-      <div className="min-h-screen rounded-t-xl bg-[#FAFAF9] px-6 pt-14 pb-20">
+    <div className="min-h-screen px-3 py-3 sm:px-[60px] sm:py-24">
+      <div className="min-h-screen rounded-xl bg-[#FAFAF9] px-6 pt-14 pb-20">
         <main className="mx-auto max-w-[483px]">
           <img src="/me.jpg" alt="David Kweka" className="size-[158px] rounded-full" />
 
