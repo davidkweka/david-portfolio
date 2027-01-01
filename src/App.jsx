@@ -63,14 +63,13 @@ export default function App() {
             I’m a software developer &amp; IT specialist based in Dar es Salaam, TZ.
           </h1>
 
-          <p className="mt-8">
-  	I work at Computer Center Tanzania, helping customers find, set up and
-  	run the right software and networking tools. Outside work, I build with
-  	React and experiment in my home lab. Here’s{" "}
-  	<A href="#skills">what I work with</A> and{" "}
-  	<A href="#education">where I studied</A>.
-	</p>
 
+	  <p className="mt-8">
+	  Right now I’m at Computer Center Tanzania, helping customers choose, install
+  	and run software and networking solutions. Outside work I build things
+  	with <A href="#skills">various languages and frameworks</A> and tinker with
+  	my home lab.
+	</p>
 	<a href={EMAIL} className="mt-8 inline-block py-1 font-medium hover:opacity-60">
 	  <span className="underline decoration-2 underline-offset-4">Get in touch</span> →
 	</a>
